@@ -9,6 +9,10 @@
   --underline-hover: #181817;
   --dot: #181817;
   --selection: #ebebea;
+  --berkeley: #003262;
+  --breefly: #166534;
+  --google: #1a73e8;
+  --nih: #20558a;
 }
 
 :root[data-theme="dark"] {
@@ -22,6 +26,10 @@
   --underline-hover: #eae8e1;
   --dot: #eae8e1;
   --selection: #2d2c28;
+  --berkeley: #7db4f0;
+  --breefly: #6ee79c;
+  --google: #8ab4f8;
+  --nih: #6fa8d6;
 }
 
 *,
@@ -131,6 +139,33 @@ body {
 .prose a:hover,
 .contact a:hover {
   text-decoration-color: var(--underline-hover);
+}
+
+.prose a.link-berkeley {
+  color: var(--berkeley);
+  text-decoration-color: color-mix(in srgb, var(--berkeley) 38%, transparent);
+}
+
+.prose a.link-breefly {
+  color: var(--breefly);
+  text-decoration-color: color-mix(in srgb, var(--breefly) 38%, transparent);
+}
+
+.prose a.link-google {
+  color: var(--google);
+  text-decoration-color: color-mix(in srgb, var(--google) 38%, transparent);
+}
+
+.prose a.link-nih {
+  color: var(--nih);
+  text-decoration-color: color-mix(in srgb, var(--nih) 38%, transparent);
+}
+
+.prose a.link-berkeley:hover,
+.prose a.link-breefly:hover,
+.prose a.link-google:hover,
+.prose a.link-nih:hover {
+  text-decoration-color: currentColor;
 }
 
 .contact {
