@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mark Shi</title>
+  <meta name="description" content="Mark Shi — UC Berkeley. Interested in robotics, reinforcement learning, and bettering the human condition.">
+  <link rel="canonical" href="https://markshi.com">
+  <meta property="og:title" content="Mark Shi">
+  <meta property="og:description" content="UC Berkeley. Interested in robotics, reinforcement learning, and bettering the human condition.">
+  <meta property="og:url" content="https://markshi.com">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mark Shi">
+  <meta name="twitter:description" content="UC Berkeley. Interested in robotics, reinforcement learning, and bettering the human condition.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="name">Mark Shi</h1>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <section class="bio">
+      <p>
+        I'm at <span class="berkeley">UC Berkeley</span>, working on and thinking about
+        robotics, reinforcement learning, and ways to better the human condition.
+      </p>
+      <p>
+        Always happy to chat with people building ambitious things—feel free to reach out.
+      </p>
+    </section>
+
+    <nav class="links" aria-label="Links">
+      <a href="mailto:markshi@berkeley.edu">markshi@berkeley.edu</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="https://x.com/marshi07" target="_blank" rel="noopener noreferrer">X</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="https://github.com/MarkShi17" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="https://www.linkedin.com/in/mark-h-shi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+
+    <!--
+    <section class="list-section">
+      <h2>Writing</h2>
+      <ul>
+        <li>
+          <a href="/essay-slug">Essay Title</a>
+          <span class="meta">2026</span>
+        </li>
+      </ul>
+    </section>
+    -->
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var current = document.documentElement.getAttribute('data-theme');
+        var next = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
