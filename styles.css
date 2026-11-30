@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --bg: #f9f8f4;
-  --surface: #f1efe8;
-  --text: #1c1b19;
-  --text-muted: #6c6a64;
-  --rule: #e4e1d8;
-  --underline: #cbc6b8;
-  --underline-hover: #1c1b19;
-  --dot: #1c1b19;
-  --selection: #e9e5d8;
+  --bg: #fbfbfb;
+  --surface: #f2f2f1;
+  --text: #181817;
+  --text-muted: #6b6b68;
+  --rule: #e7e7e5;
+  --underline: #c8c8c4;
+  --underline-hover: #181817;
+  --dot: #181817;
+  --selection: #ebebea;
 }
 
 :root[data-theme="dark"] {
@@ -60,10 +60,10 @@ body {
 
 .masthead {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-bottom: 1.75rem;
+  padding-bottom: 1.5rem;
   margin-bottom: 2rem;
   border-bottom: 1px solid var(--rule);
   transition: border-color 180ms ease;
@@ -77,21 +77,12 @@ body {
   line-height: 1.15;
 }
 
-.subtitle {
-  margin: 0.35rem 0 0;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-  color: var(--text-muted);
-}
-
 .theme-toggle {
   appearance: none;
   background: transparent;
   border: 1px solid var(--rule);
   border-radius: 999px;
   padding: 0.3rem 0.7rem;
-  margin-top: 0.2rem;
   color: var(--text-muted);
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 0.72rem;
@@ -127,6 +118,21 @@ body {
   margin-bottom: 0;
 }
 
+.prose a,
+.contact a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color 150ms ease, color 150ms ease;
+}
+
+.prose a:hover,
+.contact a:hover {
+  text-decoration-color: var(--underline-hover);
+}
+
 .contact {
   margin-top: 2.75rem;
   padding-top: 1.5rem;
@@ -139,19 +145,6 @@ body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 0.84rem;
   transition: border-color 180ms ease;
-}
-
-.contact a {
-  color: var(--text);
-  text-decoration: underline;
-  text-decoration-color: var(--underline);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-  transition: text-decoration-color 150ms ease, color 150ms ease;
-}
-
-.contact a:hover {
-  text-decoration-color: var(--underline-hover);
 }
 
 .socials {
